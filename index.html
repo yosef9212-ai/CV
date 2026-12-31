@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>يوسف أحمد — السيرة الذاتية</title>
+  <meta name="description" content="الصفحة الشخصية والسيرة الذاتية ليوسف أحمد (م يوسف أحمد): طالب ومطور ويب ناشئ مهتم بالبرمجة والمشاريع التعليمية." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yousefvmedd.github.io/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="يوسف أحمد — السيرة الذاتية" />
+  <meta property="og:description" content="طالب ومطور ويب ناشئ مهتم بالبرمجة وبناء منصات تعليمية بسيطة." />
+  <meta property="og:url" content="https://yousefvmedd.github.io/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "يوسف أحمد",
+    "alternateName": "م يوسف أحمد",
+    "url": "https://yousefvmedd.github.io/",
+    "sameAs": [
+      "https://www.instagram.com/yousefvmedd/",
+      "https://github.com/yousefvmedd"
+    ],
+    "jobTitle": "طالب ومطور ويب ناشئ",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "القاهرة",
+      "addressCountry": "EG"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --link: #7dd3fc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 20px;
+      line-height: 1.75;
+    }
+    .card {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid var(--border);
+    }
+    .top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0; font-size: 1.85rem; color: #f8fafc; }
+    .role { color: var(--accent); font-weight: 600; margin-bottom: 16px; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: #f8fafc;
+    }
+    ul { padding-right: 20px; margin: 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      background: #0284c7;
+      color: #fff;
+      border: 0;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .btn:hover { background: #0369a1; }
+    .note { color: var(--muted); font-size: 0.88rem; margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top">
+      <h1>يوسف أحمد</h1>
+      <button class="btn" id="copyBtn" type="button">نسخ رابط الصفحة</button>
+    </div>
+    <div class="role">م يوسف أحمد — طالب ومطور ويب ناشئ</div>
+
+    <p>
+      مهتم بتطوير الويب، بناء منصات تعليمية بسيطة، وتجربة أدوات الذكاء الاصطناعي والبرمجة، مع الحرص على نشر مشاريعي وتوثيقها بشكل عملي.
+    </p>
+
+    <h2>أبرز الاهتمامات والمشاريع</h2>
+    <ul>
+      <li>تطوير صفحات ومنصات ويب تعليمية باستخدام HTML وCSS وJavaScript.</li>
+      <li>إعداد محتوى وصوتيّات تجريبية وتنظيم ملفات المشاريع.</li>
+      <li>متابعة أساسيات الأمن السيبراني وتنظيم البيانات.</li>
+    </ul>
+
+    <h2>الروابط</h2>
+    <ul>
+      <li><a href="https://www.instagram.com/yousefvmedd/" rel="me noopener noreferrer" target="_blank">Instagram (@yousefvmedd)</a></li>
+      <li><a href="https://github.com/yousefvmedd" rel="me noopener noreferrer" target="_blank">GitHub (yousefvmedd)</a></li>
+    </ul>
+
+    <p class="note" id="status"></p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("copyBtn");
+    const status = document.getElementById("status");
+    btn.addEventListener("click", async () => {
+      const url = window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+        status.textContent = "تم نسخ الرابط: " + url;
+      } catch {
+        status.textContent = "انسخ الرابط يدويًا: " + url;
+      }
+    });
+  </script>
+</body>
+</html>
